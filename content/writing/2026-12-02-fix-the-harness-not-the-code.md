@@ -5,9 +5,9 @@ date: 2026-12-02T10:00:00+01:00
 tags: [Essay]
 description: "The industry automated the writing of code but kept the checking manual. I argue the checking belongs in the harness."
 draft: false
+lead: >-
+  The software industry has mostly accepted that coding agents write the code, and the argument has moved to whether people must still read and understand all of it. I think they should not, because automating the writing while checking by hand leaves agent-speed writing stuck behind human-speed reading. Code is a closed system, and the checking can be automated in a harness, which holds the instructions that say what the software should do and the gates that verify it. For now, building that harness is the job.
 ---
-
-**TL;DR** — The software industry has mostly accepted that coding agents write the code, and the argument has moved to whether people must still read and understand all of it. I think they should not, because automating the writing while checking by hand leaves agent-speed writing stuck behind human-speed reading. Code is a closed system, and the checking can be automated in a harness, which holds the instructions that say what the software should do and the gates that verify it. For now, building that harness is the job.
 
 According to my anecdotal data, the software industry has split over the use of coding agents, and one branch is, in my not so humble opinion, simply unsustainable.
 
