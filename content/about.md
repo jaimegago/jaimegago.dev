@@ -4,7 +4,7 @@ description: Where I've been and where I'm pointing next.
 hideTitle: true
 ---
 
-Born in the south of Spain, lived in the south-west of France, Silicon Valley, Amsterdam, and now Barcelona. I've been following the autodidact's path since my parents made the mistake of getting me a computer around age 12 — breaking things, building things, fixing things, reading manuals, whatever the problem called for.
+Born in the south of Spain, lived in the south-west of France, Silicon Valley, Amsterdam, and Barcelona. Currently in the New York area. I've been following the autodidact's path since my parents made the mistake of getting me a computer around age 12 — breaking things, building things, fixing things, reading manuals, whatever the problem called for.
 
 ## Systems, at every scale
 
@@ -22,4 +22,4 @@ Esports. Ansible. Grafana. Vagrant. I was involved with each of them in their in
 
 ## Now
 
-I live in Barcelona. I work in the distributed systems infrastructure field; on my own time I build — currently a couple of open-source projects at the intersection of AI agents and infrastructure. This site is where my writing lives.
+I live in the New York area. I work in the distributed systems infrastructure field; on my own time I build — currently a couple of open-source projects at the intersection of AI agents and infrastructure. This site is where my writing lives.
